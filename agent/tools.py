@@ -53,7 +53,24 @@ def get_policy(ctx: AuthContext, policy_id: str) -> dict[str, Any]:
         agent.helpcenter.load_policy_docs() returns every parsed doc.
     """
     ### YOUR CODE HERE (HW1)
-    raise NotImplementedError("HW1: implement get_policy")
+    all_docs = load_policy_docs()  # 1. get every policy doc
+
+    for doc in all_docs:  # 2. look at them one by one
+        if doc.policy_id == policy_id:  # 3. is this the one asked for?
+            return {  # 4. yes -> hand it back
+                "ok": True,
+                "policy_id": doc.policy_id,
+                "title": doc.title,
+                "audience": doc.audience,
+                "body": doc.body,
+            }
+
+    # 5. loop ended, nothing matched -> say "not found"
+    return {
+        "ok": False,
+        "error": "not_found",
+        "reason": "no policy with id " + policy_id,
+    }
 
 
 def search_products(
@@ -96,7 +113,54 @@ def search_products(
         Use `with db.connection() as conn:` to close the database automatically.
     """
     ### YOUR CODE HERE (HW1)
-    raise NotImplementedError("HW1: implement search_products")
+    query = query.strip()
+    if not query:
+        return {"ok": False, "error": "invalid_argument", "reason": "empty query"}
+
+    if max_price_usd is not None and max_price_usd <= 0:
+        return {
+            "ok": False, "error": "invalid_argument",
+            "reason": "max_price_usd must be positive"
+        }
+
+    tokens = query.lower().split()
+
+    with db.connection() as conn:
+        store_id = None
+        if store is not None:
+            found = db.get_store_by_name(conn, store)
+            if found is None:
+                return {
+                    "ok": False, "error": "not_found",
+                    "reason": "no store named " + store
+                }
+            store_id = found.id
+        candidates = db.list_products(conn, store_id)
+
+    matches = []
+    for p in candidates:
+        text_ok = all(
+            w in p.title.lower() or w in p.description.lower() for w in tokens
+        )
+        price_ok = (max_price_usd is None) or (p.price_usd <= max_price_usd)
+        if text_ok and price_ok:
+            matches.append(p)
+
+    matches.sort(key=lambda p: (p.price_usd, p.id))
+
+    limit = max(1, min(limit, MAX_SEARCH_LIMIT))
+    matches = matches[:limit]
+
+    products = [
+        {
+            "product_id": p.id,
+            "store_id": p.store_id,
+            "title": p.title,
+            "price_usd": p.price_usd
+        }
+        for p in matches
+    ]
+    return {"ok": True, "products": products, "count": len(products)}
 
 
 def list_my_orders(ctx: AuthContext) -> dict[str, Any]:
@@ -122,7 +186,20 @@ def list_my_orders(ctx: AuthContext) -> dict[str, Any]:
         tool: the model cannot ask for someone else's orders through it.
     """
     ### YOUR CODE HERE (HW1)
-    raise NotImplementedError("HW1: implement list_my_orders")
+    if ctx.role == "support":
+        return {
+            "ok": False, "error": "invalid_argument",
+            "reason": "support staff have no orders of their own; use get_order"
+        }
+
+    with db.connection() as conn:
+        if ctx.role == "shopper":
+            orders = db.list_orders_for_user(conn, ctx.user_id, DEFAULT_ORDER_LIMIT)
+        else:  # merchant
+            orders = db.list_orders_for_store(conn, ctx.store_id, DEFAULT_ORDER_LIMIT)
+
+    public = [o.to_public_dict() for o in orders]
+    return {"ok": True, "orders": public, "count": len(public)}
 
 
 def cancel_order(ctx: AuthContext, order_id: int, reason: str) -> dict[str, Any]:
@@ -168,7 +245,24 @@ def cancel_order(ctx: AuthContext, order_id: int, reason: str) -> dict[str, Any]
     if paused is not None:
         return {"ok": False, "error": "paused", "reason": paused}
     ### YOUR CODE HERE (HW1)
-    raise NotImplementedError("HW1: implement cancel_order")
+    with db.connection() as conn:
+        order = db.get_order(conn, order_id)
+        if order is None:
+            return {"ok": False, "error": "not_found",
+                    "reason": "no order with id " + str(order_id)}
+
+        if not can_cancel_order(ctx, order.user_id, order.store_id):
+            return permission_denied(
+                "role " + ctx.role + " may not cancel order " + str(order_id))
+
+        if order.status != "placed":
+            return {"ok": False, "error": "not_eligible",
+                    "reason": "order status is " + order.status +
+                              "; orders can be cancelled only before shipment"}
+
+        db.set_order_status(conn, order_id, "cancelled")
+
+    return {"ok": True, "order_id": order_id, "status": "cancelled"}
 
 
 def find_order(ctx: AuthContext, query: str) -> dict[str, Any]:
@@ -203,4 +297,26 @@ def find_order(ctx: AuthContext, query: str) -> dict[str, Any]:
         match, return {"ok": True, "orders": []}.
     """
     ### YOUR CODE HERE (HW1)
-    raise NotImplementedError("HW1: implement find_order")
+    with db.connection() as conn:
+        if ctx.role == "shopper":
+            candidates = db.list_order_search_candidates(conn, user_id=ctx.user_id)
+        elif ctx.role == "merchant":
+            candidates = db.list_order_search_candidates(conn, store_id=ctx.store_id)
+        elif ctx.role == "support":
+            candidates = db.list_order_search_candidates(conn, all_orders=True)
+        else:
+            return permission_denied("role " + str(ctx.role) + " may not search orders")
+
+        titles = {p.id: p.title for p in db.list_products(conn)}
+
+        q = query.lower()
+        matches = []
+        for o in candidates:
+            title = titles.get(o.product_id, "")
+            if q in title.lower() or title.lower() in q:
+                matches.append(o)
+
+        top = matches[:5]
+        orders = [o.to_public_dict() for o in top]
+
+    return {"ok": True, "orders": orders}
