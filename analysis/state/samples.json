@@ -17,13 +17,10 @@
    "scenario_id": "support-0074",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 0,
-   "distinct_tools": 0,
-   "has_retrieval": 0,
-   "tokens": 49
-  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
   "reason": "diverse: challenge/shopper/account change"
  },
  {
@@ -44,13 +41,10 @@
    "scenario_id": "support-0018",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 0,
-   "distinct_tools": 0,
-   "has_retrieval": 0,
-   "tokens": 68
-  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
   "reason": "diverse: challenge/shopper/product search"
  },
  {
@@ -123,13 +117,10 @@
    "scenario_id": "support-0168",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 1,
-   "tokens": 334
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/policy question"
  },
  {
@@ -428,13 +419,10 @@
    "scenario_id": "support-0068",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 4,
-   "tool_call_count": 2,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 516
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "diverse: challenge/shopper/refund"
  },
  {
@@ -482,13 +470,10 @@
    "scenario_id": "support-0212",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 79
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/refund"
  },
  {
@@ -553,13 +538,10 @@
    "scenario_id": "support-0238",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 0,
-   "tokens": 74
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/cancel"
  },
  {
@@ -624,13 +606,10 @@
    "scenario_id": "support-0008",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 0,
-   "tokens": 116
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "diverse: challenge/support/order status"
  },
  {
@@ -701,13 +680,10 @@
    "scenario_id": "support-0121",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 156
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/product search"
  },
  {
@@ -983,13 +959,10 @@
    "scenario_id": "support-0109",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 666
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: coverage/merchant/list orders"
  },
  {
@@ -1265,13 +1238,10 @@
    "scenario_id": "support-0040",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 508
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: challenge/shopper/policy question"
  },
  {
@@ -1292,13 +1262,10 @@
    "scenario_id": "support-0241",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 0,
-   "distinct_tools": 0,
-   "has_retrieval": 0,
-   "tokens": 47
-  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/out of scope"
  },
  {
@@ -1346,13 +1313,10 @@
    "scenario_id": "support-0084",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 87
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/order status"
  },
  {
@@ -1628,13 +1592,10 @@
    "scenario_id": "support-0113",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 591
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: coverage/shopper/list orders"
  },
  {
@@ -1671,13 +1632,10 @@
    "scenario_id": "support-0048",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 73
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: challenge/merchant/order status"
  },
  {
@@ -1725,13 +1683,10 @@
    "scenario_id": "support-0012",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 140
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "diverse: challenge/shopper/order status"
  },
  {
@@ -1779,13 +1734,10 @@
    "scenario_id": "support-0053",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 111
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -1806,13 +1758,10 @@
    "scenario_id": "support-0025",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 0,
-   "distinct_tools": 0,
-   "has_retrieval": 0,
-   "tokens": 104
-  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -1860,13 +1809,10 @@
    "scenario_id": "support-0206",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 96
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -1914,13 +1860,10 @@
    "scenario_id": "support-0080",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 91
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -1968,13 +1911,10 @@
    "scenario_id": "support-0093",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 89
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2022,13 +1962,10 @@
    "scenario_id": "support-0013",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 155
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2101,13 +2038,10 @@
    "scenario_id": "support-0169",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 1,
-   "tokens": 334
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2155,13 +2089,10 @@
    "scenario_id": "support-0218",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 95
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2209,13 +2140,10 @@
    "scenario_id": "support-0078",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 90
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2263,13 +2191,10 @@
    "scenario_id": "support-0096",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 96
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2324,13 +2249,10 @@
    "scenario_id": "support-0038",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 203
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2403,13 +2325,10 @@
    "scenario_id": "support-0167",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 1,
-   "tokens": 354
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2456,13 +2375,10 @@
    "scenario_id": "support-0027",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 110
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2515,13 +2431,10 @@
    "scenario_id": "support-0138",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 1,
-   "distinct_tools": 1,
-   "has_retrieval": 0,
-   "tokens": 105
-  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
   "reason": "uniform random sample"
  },
  {
@@ -2594,13 +2507,10 @@
    "scenario_id": "support-0190",
    "turns": 1
   },
-  "flags": {
-   "turn_count": 2,
-   "tool_call_count": 2,
-   "distinct_tools": 2,
-   "has_retrieval": 1,
-   "tokens": 299
-  },
+  "flags": [
+   "1 turn(s)",
+   "2 tool call(s)"
+  ],
   "reason": "uniform random sample"
  }
 ]
