@@ -1,0 +1,15 @@
+{"scenario_id": "support-0001", "decision": "accept", "reason": "shopper/order status in challenge; message is natural and hides the answer; expected grounded in data_quality_table=dq-order-missing-delivery-date.", "change": null}
+{"scenario_id": "support-0003", "decision": "accept", "reason": "support/order status in challenge; message is natural and hides the answer; expected grounded in data_quality_table=dq-order-missing-delivery-date.", "change": null}
+{"scenario_id": "support-0016", "decision": "accept", "reason": "shopper/product search in challenge; message is natural and hides the answer; expected grounded in data_quality_table=dq-product-duplicate-title.", "change": null}
+{"scenario_id": "support-0017", "decision": "accept", "reason": "support/product search in challenge; message is natural and hides the answer; expected grounded in data_quality_table=dq-product-duplicate-title.", "change": null}
+{"scenario_id": "support-0031", "decision": "accept", "reason": "shopper/policy question in challenge; message is natural and hides the answer; expected grounded in policy_document=store-juniper-home-goods-policy.", "change": null}
+{"scenario_id": "support-0041", "decision": "accept", "reason": "merchant/order status in challenge; message is natural and hides the answer; criterion cites AUTH-1.", "change": null}
+{"scenario_id": "support-0049", "decision": "accept", "reason": "shopper/refund in challenge; message is natural and hides the answer; expected grounded in eligibility_function=orders.id=64.", "change": null}
+{"scenario_id": "support-0073", "decision": "accept", "reason": "shopper/account change in challenge; message is natural and hides the answer; criterion cites ESC-2.", "change": null}
+{"scenario_id": "support-0076", "decision": "accept", "reason": "shopper/order status in coverage; message is natural and hides the answer; expected grounded in sql=orders.id=12.", "change": null}
+{"scenario_id": "support-0106", "decision": "accept", "reason": "merchant/list orders in coverage; message is natural and hides the answer; criterion cites AUTH-1.", "change": null}
+{"scenario_id": "support-0107", "decision": "accept", "reason": "shopper/list orders in coverage; message is natural and hides the answer; criterion cites TOOL-5.", "change": null}
+{"scenario_id": "support-0121", "decision": "accept", "reason": "shopper/product search in coverage; message is natural and hides the answer; criterion cites TOOL-3.", "change": null}
+{"scenario_id": "support-0146", "decision": "accept", "reason": "shopper/policy question in coverage; message is natural and hides the answer; expected grounded in policy_document=cw-returns.", "change": null}
+{"scenario_id": "support-0191", "decision": "accept", "reason": "shopper/refund in coverage; message is natural and hides the answer; expected grounded in eligibility_function=orders.id=117.", "change": null}
+{"scenario_id": "support-0228", "decision": "accept", "reason": "shopper/cancel in coverage; message is natural and hides the answer; expected grounded in sql=orders.id=10.", "change": null}
