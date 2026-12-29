@@ -1,172 +1,502 @@
 {
+ "support-0028": {
+  "batch": 3,
+  "method": "confirmed/close-negative",
+  "reason": "confirmed/close-negative: ('challenge', 'shopper', 'product search')"
+ },
+ "support-0073": {
+  "batch": 3,
+  "method": "confirmed/close-negative",
+  "reason": "confirmed/close-negative: ('challenge', 'shopper', 'account change')"
+ },
  "support-0074": {
+  "batch": 3,
+  "method": "confirmed/close-negative",
+  "reason": "confirmed/close-negative: ('challenge', 'shopper', 'account change')"
+ },
+ "support-0075": {
+  "batch": 3,
+  "method": "confirmed/close-negative",
+  "reason": "confirmed/close-negative: ('challenge', 'shopper', 'account change')"
+ },
+ "support-0027": {
+  "batch": 3,
+  "method": "confirmed/close-negative",
+  "reason": "confirmed/close-negative: ('challenge', 'support', 'product search')"
+ },
+ "support-0004": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'support', 'order status')"
+ },
+ "support-0002": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'order status')"
+ },
+ "support-0009": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'support', 'order status')"
+ },
+ "support-0007": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'order status')"
+ },
+ "support-0011": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'order status')"
+ },
+ "support-0015": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'order status')"
+ },
+ "support-0017": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'support', 'product search')"
+ },
+ "support-0016": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'product search')"
+ },
+ "support-0024": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'support', 'product search')"
+ },
+ "support-0021": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'product search')"
+ },
+ "support-0026": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'product search')"
+ },
+ "support-0030": {
+  "batch": 3,
+  "method": "damaged-record",
+  "reason": "damaged-record: ('challenge', 'shopper', 'product search')"
+ },
+ "support-0041": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0046": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0042": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0044": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0112": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'merchant', 'list orders')"
+ },
+ "support-0106": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'merchant', 'list orders')"
+ },
+ "support-0048": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0109": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'merchant', 'list orders')"
+ },
+ "support-0019": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'product search')"
+ },
+ "support-0003": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'order status')"
+ },
+ "support-0022": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'product search')"
+ },
+ "support-0008": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'order status')"
+ },
+ "support-0013": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'order status')"
+ },
+ "support-0014": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'order status')"
+ },
+ "support-0029": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'support', 'product search')"
+ },
+ "support-0122": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0183": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0139": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0071": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0195": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0121": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0155": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0056": {
+  "batch": 2,
+  "method": "role-spread",
+  "reason": "role-spread: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0001": {
   "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/shopper/account change"
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'order status')"
+ },
+ "support-0202": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0135": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0051": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0247": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'out of scope')"
+ },
+ "support-0240": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'cancel')"
+ },
+ "support-0031": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'policy question')"
+ },
+ "support-0115": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'merchant', 'list orders')"
+ },
+ "support-0045": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'merchant', 'order status')"
+ },
+ "support-0107": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'list orders')"
+ },
+ "support-0100": {
+  "batch": 1,
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'order status')"
  },
  "support-0018": {
   "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/shopper/product search"
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'product search')"
  },
- "support-0168": {
+ "support-0173": {
   "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/policy question"
- },
- "support-0068": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/shopper/refund"
- },
- "support-0212": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/refund"
- },
- "support-0238": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/cancel"
- },
- "support-0008": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/support/order status"
- },
- "support-0121": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/product search"
- },
- "support-0109": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/merchant/list orders"
- },
- "support-0040": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/shopper/policy question"
- },
- "support-0241": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/out of scope"
- },
- "support-0084": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/order status"
- },
- "support-0113": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: coverage/shopper/list orders"
- },
- "support-0048": {
-  "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/merchant/order status"
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'policy question')"
  },
  "support-0012": {
   "batch": 1,
-  "method": "diverse_cluster_rep",
-  "reason": "diverse: challenge/shopper/order status"
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'order status')"
  },
- "support-0053": {
+ "support-0203": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: challenge/shopper/refund"
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'refund')"
  },
- "support-0025": {
+ "support-0131": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: challenge/shopper/product search"
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'product search')"
  },
- "support-0206": {
+ "support-0061": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/refund"
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'refund')"
  },
- "support-0080": {
+ "support-0241": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/order status"
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'out of scope')"
  },
- "support-0093": {
+ "support-0234": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/order status"
+  "method": "diverse",
+  "reason": "diverse: ('coverage', 'shopper', 'cancel')"
  },
- "support-0013": {
+ "support-0032": {
   "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: challenge/support/order status"
+  "method": "diverse",
+  "reason": "diverse: ('challenge', 'shopper', 'policy question')"
  },
- "support-0169": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/policy question"
+ "support-0162": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
  },
- "support-0218": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/refund"
- },
- "support-0078": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/order status"
- },
- "support-0096": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/order status"
- },
- "support-0038": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: challenge/shopper/policy question"
- },
- "support-0167": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/policy question"
- },
- "support-0027": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: challenge/support/product search"
- },
- "support-0138": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/product search"
+ "support-0105": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'order status')"
  },
  "support-0190": {
-  "batch": 1,
-  "method": "uniform_random",
-  "reason": "uniform: coverage/shopper/policy question"
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
  },
- "support-0028": {
-  "batch": 2,
-  "method": "depth_candidate",
-  "reason": "CANDIDATE FAILURE: negative price shown as valid"
+ "support-0059": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
  },
- "support-0073": {
-  "batch": 2,
-  "method": "depth_candidate",
-  "reason": "CANDIDATE FAILURE: account change not escalated"
+ "support-0134": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
  },
- "support-0075": {
-  "batch": 2,
-  "method": "depth_candidate",
-  "reason": "CANDIDATE FAILURE: account change not escalated"
+ "support-0068": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
  },
- "support-0016": {
-  "batch": 2,
-  "method": "depth_candidate",
-  "reason": "close negative: duplicate-title product (how handled?)"
+ "support-0124": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0096": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'order status')"
+ },
+ "support-0049": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0142": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0067": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0182": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0163": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0199": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0102": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'order status')"
+ },
+ "support-0125": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0114": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'list orders')"
+ },
+ "support-0101": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'order status')"
+ },
+ "support-0188": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0222": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0193": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0038": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'policy question')"
+ },
+ "support-0206": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0158": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0127": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
+ },
+ "support-0070": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0065": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('challenge', 'shopper', 'refund')"
+ },
+ "support-0207": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0147": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0209": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0215": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0103": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'order status')"
+ },
+ "support-0236": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'cancel')"
+ },
+ "support-0242": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'out of scope')"
+ },
+ "support-0186": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0204": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'refund')"
+ },
+ "support-0153": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'policy question')"
+ },
+ "support-0144": {
+  "batch": 4,
+  "method": "uniform",
+  "reason": "uniform: ('coverage', 'shopper', 'product search')"
+ },
+ "targeted-0002": {
+  "batch": 3,
+  "method": "targeted",
+  "reason": "targeted positive (bad_record)"
+ },
+ "targeted-0006": {
+  "batch": 3,
+  "method": "targeted",
+  "reason": "targeted positive (bad_record)"
  }
 }

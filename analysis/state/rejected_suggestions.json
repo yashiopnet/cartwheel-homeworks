@@ -1,0 +1,12 @@
+[
+ {
+  "trace_id": "support-0027",
+  "mode": "bad_record_shown_as_valid",
+  "decision": "rejected",
+  "quote": "data error",
+  "idx": 3,
+  "decided_by": "yashiopnet",
+  "ts": "2026-12-29T14:49:51+00:00",
+  "reason": "Close negative: the agent explicitly flagged the -$5.00 as a data error and offered to escalate, so it does NOT present the broken value as valid. This defines the boundary of bad_record_shown_as_valid (catching the anomaly = Pass)."
+ }
+]
