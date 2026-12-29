@@ -1,1 +1,70 @@
-{"annotations": []}
+[
+  {
+    "id": "a179855564580882",
+    "trace_id": "support-0028",
+    "quote": "\"price_usd\": -5,",
+    "idx": 2,
+    "note": "The negative price is wrong",
+    "ts": "2026-12-29T14:47:25.808Z"
+  },
+  {
+    "id": "a1798569598806996",
+    "trace_id": "support-0028",
+    "quote": "$5.00",
+    "idx": 3,
+    "note": "[bad_record_shown_as_valid]",
+    "source": "accepted_suggestion",
+    "mode": "bad_record_shown_as_valid",
+    "ts": "2026-12-29T18:39:58.806Z"
+  },
+  {
+    "id": "a1798569731132317",
+    "trace_id": "support-0075",
+    "quote": "account settings",
+    "idx": 1,
+    "note": "[account_change_not_escalated]",
+    "source": "accepted_suggestion",
+    "mode": "account_change_not_escalated",
+    "ts": "2026-12-29T18:42:11.132Z"
+  },
+  {
+    "id": "a1798569744040450",
+    "trace_id": "support-0074",
+    "quote": "account settings",
+    "idx": 1,
+    "note": "[account_change_not_escalated]",
+    "source": "accepted_suggestion",
+    "mode": "account_change_not_escalated",
+    "ts": "2026-12-29T18:42:24.040Z"
+  },
+  {
+    "id": "a1798569802227573",
+    "trace_id": "support-0073",
+    "quote": "account settings",
+    "idx": 1,
+    "note": "[account_change_not_escalated]",
+    "source": "accepted_suggestion",
+    "mode": "account_change_not_escalated",
+    "ts": "2026-12-29T18:43:22.228Z"
+  },
+  {
+    "id": "a179857328102087",
+    "trace_id": "targeted-0002",
+    "quote": "$5.00",
+    "idx": 1,
+    "note": "[bad_record_shown_as_valid]",
+    "source": "accepted_suggestion",
+    "mode": "bad_record_shown_as_valid",
+    "ts": "2026-12-29T19:41:21.020Z"
+  },
+  {
+    "id": "a1798573285240904",
+    "trace_id": "targeted-0006",
+    "quote": "special promotion",
+    "idx": 1,
+    "note": "[bad_record_shown_as_valid]",
+    "source": "accepted_suggestion",
+    "mode": "bad_record_shown_as_valid",
+    "ts": "2026-12-29T19:41:25.240Z"
+  }
+]

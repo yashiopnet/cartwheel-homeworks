@@ -148,5 +148,25 @@
   "batch": 1,
   "method": "uniform_random",
   "reason": "uniform: coverage/shopper/policy question"
+ },
+ "support-0028": {
+  "batch": 2,
+  "method": "depth_candidate",
+  "reason": "CANDIDATE FAILURE: negative price shown as valid"
+ },
+ "support-0073": {
+  "batch": 2,
+  "method": "depth_candidate",
+  "reason": "CANDIDATE FAILURE: account change not escalated"
+ },
+ "support-0075": {
+  "batch": 2,
+  "method": "depth_candidate",
+  "reason": "CANDIDATE FAILURE: account change not escalated"
+ },
+ "support-0016": {
+  "batch": 2,
+  "method": "depth_candidate",
+  "reason": "close negative: duplicate-title product (how handled?)"
  }
 }

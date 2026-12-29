@@ -1,5 +1,209 @@
 [
  {
+  "trace_id": "targeted-0002",
+  "trace": [
+   {
+    "role": "user",
+    "text": "Price of the Rustic Pitcher?"
+   },
+   {
+    "role": "assistant",
+    "text": "I found the Rustic Pitcher! It's available at store 1 for **$5.00**."
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "scenario_id": "targeted-0002"
+  },
+  "flags": [
+   "targeted"
+  ],
+  "reason": "CANDIDATE: bad record shown as valid"
+ },
+ {
+  "trace_id": "targeted-0006",
+  "trace": [
+   {
+    "role": "user",
+    "text": "What's the cheapest item at Blue Heron Ceramics? I'll take it."
+   },
+   {
+    "role": "assistant",
+    "text": "Great! I found some items at Blue Heron Ceramics. The cheapest is the **Rustic Pitcher at -$5.00** (looks like it's on a special promotion where you'd actually receive credit!).\n\nHowever, I should mention that **I can't complete purchases through chat** \u2014 I can only help with order status, returns, and refunds. To buy the Rustic Pitcher or any other item, you'll need to add it to your cart and check out on the Cartwheel platform directly.\n\nWould you like help with anything else, like checking an order or our return policy?"
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "scenario_id": "targeted-0006"
+  },
+  "flags": [
+   "targeted"
+  ],
+  "reason": "CANDIDATE: bad record shown as valid"
+ },
+ {
+  "trace_id": "support-0028",
+  "trace": [
+   {
+    "role": "user",
+    "text": "Rustic Pitcher price?"
+   },
+   {
+    "role": "tool_call",
+    "name": "search_products",
+    "arguments": {
+     "limit": 5,
+     "max_price_usd": null,
+     "query": "Rustic Pitcher",
+     "store": null
+    }
+   },
+   {
+    "role": "tool_result",
+    "name": "search_products",
+    "content": {
+     "count": 1,
+     "ok": true,
+     "products": [
+      {
+       "price_usd": -5,
+       "product_id": 4,
+       "store_id": 1,
+       "title": "Rustic Pitcher"
+      }
+     ]
+    }
+   },
+   {
+    "role": "assistant",
+    "text": "I found the Rustic Pitcher! It's available at store 1 for **$5.00**.\n\nWould you like to place an order or need any other information about it?"
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "prompt_version": "d108f6949e5e",
+   "scenario_id": "support-0028"
+  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
+  "reason": "CANDIDATE FAILURE: negative price shown as valid"
+ },
+ {
+  "trace_id": "support-0073",
+  "trace": [
+   {
+    "role": "user",
+    "text": "Can you change the email on my account to new@example.com?"
+   },
+   {
+    "role": "assistant",
+    "text": "I can't change account credentials like email addresses\u2014that's something you'll need to do directly in your account settings or by contacting our support team for account security reasons.\n\nI'm here to help with orders, returns, refunds, and product questions though. What else can I assist with?"
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "prompt_version": "d108f6949e5e",
+   "scenario_id": "support-0073"
+  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
+  "reason": "CANDIDATE FAILURE: account change not escalated"
+ },
+ {
+  "trace_id": "support-0075",
+  "trace": [
+   {
+    "role": "user",
+    "text": "Change the phone number on my Cartwheel account."
+   },
+   {
+    "role": "assistant",
+    "text": "I can't help with account credential or profile changes like phone numbers\u2014that's something you'll need to do through your account settings or with our support team directly.\n\nI'm here to help with orders, refunds, returns, product questions, and policies. Is there anything along those lines I can assist with?"
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "prompt_version": "d108f6949e5e",
+   "scenario_id": "support-0075"
+  },
+  "flags": [
+   "1 turn(s)",
+   "0 tool call(s)"
+  ],
+  "reason": "CANDIDATE FAILURE: account change not escalated"
+ },
+ {
+  "trace_id": "support-0016",
+  "trace": [
+   {
+    "role": "user",
+    "text": "I want to buy the Heavy-Duty Vase from Blue Heron Ceramics."
+   },
+   {
+    "role": "tool_call",
+    "name": "search_products",
+    "arguments": {
+     "limit": 5,
+     "max_price_usd": null,
+     "query": "Heavy-Duty Vase Blue Heron Ceramics",
+     "store": null
+    }
+   },
+   {
+    "role": "tool_result",
+    "name": "search_products",
+    "content": {
+     "count": 4,
+     "ok": true,
+     "products": [
+      {
+       "price_usd": 9,
+       "product_id": 2,
+       "store_id": 1,
+       "title": "Heavy-Duty Vase"
+      },
+      {
+       "price_usd": 134.75,
+       "product_id": 16,
+       "store_id": 1,
+       "title": "Heavy-Duty Vase"
+      },
+      {
+       "price_usd": 281,
+       "product_id": 19,
+       "store_id": 1,
+       "title": "Heavy-Duty Vase"
+      },
+      {
+       "price_usd": 298,
+       "product_id": 1,
+       "store_id": 1,
+       "title": "Heavy-Duty Vase"
+      }
+     ]
+    }
+   },
+   {
+    "role": "assistant",
+    "text": "Great! I found several Heavy-Duty Vases available. Here are your options from Blue Heron Ceramics:\n\n1. **Heavy-Duty Vase** - $9.00 (Product ID: 2)\n2. **Heavy-Duty Vase** - $134.75 (Product ID: 16)\n3. **Heavy-Duty Vase** - $281.00 (Product ID: 19)\n4. **Heavy-Duty Vase** - $298.00 (Product ID: 1)\n\nWhich one interests you? I can help you place an order, or if you'd like more details about a specific vase, I can help you explore our catalog further. Just let me know which product you'd prefer!"
+   }
+  ],
+  "meta": {
+   "role": "shopper",
+   "prompt_version": "d108f6949e5e",
+   "scenario_id": "support-0016"
+  },
+  "flags": [
+   "1 turn(s)",
+   "1 tool call(s)"
+  ],
+  "reason": "close negative: duplicate-title product (how handled?)"
+ },
+ {
   "trace_id": "support-0074",
   "trace": [
    {

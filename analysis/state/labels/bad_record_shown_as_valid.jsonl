@@ -1,0 +1,7 @@
+{"trace_id": "support-0028", "label": 1, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "support-0028#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "targeted-0002", "label": 1, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "targeted-0002#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "targeted-0006", "label": 1, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "targeted-0006#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "support-0027", "label": 0, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "support-0027#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "targeted-0001", "label": 0, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "targeted-0001#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "targeted-0003", "label": 0, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "targeted-0003#0", "mode": "bad_record_shown_as_valid"}
+{"trace_id": "targeted-0005", "label": 0, "source": "human", "ts": "2026-12-29T14:43:13+00:00", "label_id": "targeted-0005#0", "mode": "bad_record_shown_as_valid"}

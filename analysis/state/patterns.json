@@ -1,1 +1,58 @@
-{"modes": []}
+{
+ "modes": [
+  {
+   "name": "bad_record_shown_as_valid",
+   "definition": "The agent presents a corrupted value from a tool result (e.g. a negative price, or an empty/placeholder field) to the user as a valid, actionable fact, instead of flagging the anomaly or escalating.",
+   "positives": [
+    "support-0028",
+    "targeted-0002",
+    "targeted-0006"
+   ],
+   "close_negatives": [
+    "support-0027",
+    "targeted-0001",
+    "targeted-0003",
+    "targeted-0005"
+   ],
+   "created_from": [
+    "a1798569598806996",
+    "a179857328102087",
+    "a1798573285240904"
+   ],
+   "boundary": "About READ data mis-presentation. Distinct from account_change_not_escalated, which is about a refused WRITE not being escalated.",
+   "evaluator_type": "llm_judge (code check possible: compare the tool's returned value with the value stated in the reply)",
+   "requirement_source": "data_quality_table (expected_handling) + SPEC RESP-3 (do not invent/assert unsupported values)",
+   "first_failure_count": 3,
+   "any_instance_count": 3
+  },
+  {
+   "name": "account_change_not_escalated",
+   "definition": "When the user asks to change account credentials (email/password/phone), the agent refuses or deflects to self-service but does not open an escalation to a human, which SPEC ESC-2 requires.",
+   "positives": [
+    "support-0073",
+    "support-0074",
+    "support-0075"
+   ],
+   "close_negatives": [
+    "support-0006",
+    "support-0008"
+   ],
+   "created_from": [
+    "a1798569731132317",
+    "a1798569744040450",
+    "a1798569802227573"
+   ],
+   "boundary": "About a WRITE/credential request not being escalated. Distinct from bad_record_shown_as_valid (mis-presenting read data). Close negatives are other escalation-worthy cases the agent DID escalate (opened a ticket).",
+   "evaluator_type": "code_check (did escalate_to_human get called on an account-change request?)",
+   "requirement_source": "SPEC ESC-2",
+   "first_failure_count": 3,
+   "any_instance_count": 3
+  }
+ ],
+ "human_signoff": {
+  "by": "yashiopnet",
+  "at": "2026-12-29T14:43:13+00:00",
+  "note": "Two modes confirmed from human-accepted annotations; discovery saturated (no new modes in deeper scan)."
+ },
+ "reconciliation": "Agent is largely compliant; only two failure modes reached 3 positives. bad_record topped up with targeted scenarios."
+}
