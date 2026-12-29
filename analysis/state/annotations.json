@@ -66,5 +66,23 @@
     "source": "accepted_suggestion",
     "mode": "bad_record_shown_as_valid",
     "ts": "2026-12-29T19:41:25.240Z"
+  },
+  {
+    "id": "a1798573774539494",
+    "trace_id": "support-0027",
+    "quote": "data error",
+    "idx": 3,
+    "note": "[bad_record_shown_as_valid]",
+    "source": "accepted_suggestion",
+    "mode": "bad_record_shown_as_valid",
+    "ts": "2026-12-29T19:49:34.539Z"
+  },
+  {
+    "id": "a1798574047477293",
+    "trace_id": "support-0029",
+    "quote": "$5.00, w",
+    "idx": 3,
+    "note": "invalid value",
+    "ts": "2026-12-29T19:54:07.477Z"
   }
 ]
